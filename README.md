@@ -9,3 +9,8 @@ I'm an amateur dad trying to go pro. In the meantime, I make tools for VFX and C
 - **[Foxtrot](https://campsquatch.games/foxtrot):** a mobile game that makes you touch grass
 - **[Pliny](https://github.com/waninggibbon/pliny):** an open source writing tool
 - And writing articles, poems and essays that I don't expect anyone to read on [nathymack.com](https://www.nathymack.com/). In fact, at the time of writing, I haven't published any of my writing. Partially because its not very good and partially because its never quite finished. But who knows, click that link often enough and something may eventually see the light of day. 
+
+
+### FAQ
+
+- I literally don't think I've ever been asked the same question more than once.
