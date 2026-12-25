@@ -1,24 +1,11 @@
-# Howdy I'm nathaniel mackinlay, but you can call me nathy 👋
+### howdy partner 🤙
 
 <!--
 **nathy-dev/nathy-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
-I'm a professional software engineer who moonlights as a game dev.
+I'm an amateur dad trying to go pro. In the meantime, I make tools for VFX and CG artists at AWS Deadline Cloud.
 
-## 🔭 I’m currently working on...
-- [AWS Deadline Cloud](https://aws.amazon.com/deadline-cloud/)
-- My own [shitty tech blog](https://nathy.dev/blog)
-- A fitness game about collecting cryptics
-- Way too many react apps
-
-    
-## 🌱 I’m currently learning...
-- Game design
-- the Unity game engine
-- Rust / Tauri
-
-
-## 👋 I've worked on...
-- An internal CMS @ Amazon
-- The microfrontend web platform @ AWS CodeCatalyst
-- hawaiianairlines.com
+### stuff I'm working on when I'm not working
+- **[Foxtrot](https://campsquatch.games/foxtrot):** a mobile game that makes you touch grass
+- **[Pliny](https://github.com/waninggibbon/pliny):** an open source writing tool
+- And writing articles, poems and essays that I don't expect anyone to read on [nathymack.com](https://www.nathymack.com/). In fact, at the time of writing, I haven't published any of my writing. Partially because its not very good and partially because its never quite finished. But who knows, click that link often enough and something may eventually see the light of day. 
